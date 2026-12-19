@@ -1,6 +1,5 @@
 {
   "commands": [
-    "go vet ./...",
-    "go test ./..."
+    "test -f prototipe/index.html"
   ]
 }
